@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EAT.COM</title>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+  <script type="module">
+    import Chatbot from "https://cdn.jsdelivr.net/npm/flowise-embed/dist/web.js"
+    Chatbot.init({
+      chatflowid: "a73bca61-56f7-4602-8ab9-d4cff283427f",
+      apiHost: "https://cloud.flowiseai.com",
+      theme: {
+        button: {
+          backgroundColor: "#DA291C",
+          right: 20,
+          bottom: 20,
+          size: "large",
+          iconColor: "white",
+        },
+        chatWindow: {
+          showTitle: true,
+          title: "EAT.COM Chatbot",
+          titleAvatarSrc: "./src/assets/hubot-svgrepo-com.svg",
+          showAgentMessages: true,
+          welcomeMessage: "Hello! 🍔 hungry? Ask me about our menu or offers!",
+          errorMessage: "Oops! Something went wrong. Please try again.",
+          backgroundColor: "#ffffff",
+          height: 500,
+          width: 400,
+          fontSize: 16,
+
+          botMessage: {
+            backgroundColor: "#f7f8ff",
+            textColor: "#303235",
+            showAvatar: true,
+            avatarSrc: "./src/assets/hubot-svgrepo-com.svg",
+          },
+
+          userMessage: {
+            backgroundColor: "#DA291C",
+            textColor: "#ffffff",
+            showAvatar: true,
+            avatarSrc: "./src/assets/user-svgrepo-com.svg",
+          },
+
+          textInput: {
+            placeholder: "Type your question here...",
+            backgroundColor: "#ffffff",
+            textColor: "black",
+            sendButtonColor: "#DA291C",
+          }
+        }
+      }
+    })
+  </script>
+</body>
+
+</html>
